@@ -26,7 +26,7 @@
 ### 🛠️ Tech & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,java,html,css,js,nodejs,mysql,linux,git,github&perline=6" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,java,html,css,js,nodejs,mysql,linux,git,docker&perline=6" alt="Tech stack" />
 </p>
 
 ---
@@ -44,14 +44,14 @@
 ### 🌐 My website
 
 <p align="center">
-  <a href="http://PoksyStorage.ddns.net">
+  <a href="http://PoksyStorage.ddns.net/demo">
     <img src="PoksyStorage.webp" alt="PoksyStorage" width="100" />
   </a>
   <br />
   <b>PoksyStorage</b> - a private file hosting service I made myself
   <br /><br />
-  <a href="http://PoksyStorage.ddns.net">
-    <img src="https://img.shields.io/badge/Visit%20PoksyStorage-2F6BFF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE4IDEzdjZhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWOGEyIDIgMCAwIDEgMi0yaDYiLz48cG9seWxpbmUgcG9pbnRzPSIxNSAzIDIxIDMgMjEgOSIvPjxsaW5lIHgxPSIxMCIgeTE9IjE0IiB4Mj0iMjEiIHkyPSIzIi8+PC9zdmc+" alt="Visit PoksyStorage" />
+  <a href="http://PoksyStorage.ddns.net/demo">
+    <img src="https://img.shields.io/badge/Try the demo of%20PoksyStorage-2F6BFF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE4IDEzdjZhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWOGEyIDIgMCAwIDEgMi0yaDYiLz48cG9seWxpbmUgcG9pbnRzPSIxNSAzIDIxIDMgMjEgOSIvPjxsaW5lIHgxPSIxMCIgeTE9IjE0IiB4Mj0iMjEiIHkyPSIzIi8+PC9zdmc+" alt="Try the Demo of PoksyStorage" />
   </a>
 </p>
 
